@@ -7,7 +7,7 @@ summary: Academic reports and slides compiled, audited and versioned by a single
 projectStatus: active
 stack: [Rust, Tectonic, XeTeX, Beamer, biblatex]
 repoUrl: https://github.com/mrln-trrs/m-docflow-showcase
-demoUrl: https://mrln-trrs.github.io/m-docflow-showcase/
+demoUrl: https://mte-portafolio.vercel.app/en/projects/m-docflow/showcase
 sections: [architecture]
 ---
 
