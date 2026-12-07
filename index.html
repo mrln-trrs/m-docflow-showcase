@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>m-docflow · Informes y presentaciones con TeX en un solo ejecutable</title>
+<meta name="description" content="Motor de documentación académica en Rust con TeX integrado: informes, presentaciones Beamer y auditoría.">
+<style>
+:root{--t:#111;--s:#555;--b:#e5e5e5;--a:#0b57d0;--f:#fafafa}
+@media (prefers-color-scheme:dark){:root{--t:#eee;--s:#aaa;--b:#333;--a:#8ab4f8;--f:#161616}body{background:#0d0d0d}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t)}
+main{max-width:1080px;margin:0 auto;padding:48px 20px 64px}
+header p.lead{font-size:1.2rem;color:var(--s);max-width:760px}h1{font-size:2.6rem;margin:0 0 .2em}h2{margin-top:2.4em;border-bottom:1px solid var(--b);padding-bottom:.3em}
+.chips span{display:inline-block;border:1px solid var(--b);border-radius:999px;padding:2px 12px;margin:0 6px 6px 0;font-size:.85rem;color:var(--s)}
+.nota{background:var(--f);border-left:4px solid var(--a);padding:10px 14px;color:var(--s)}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--b);padding:8px;text-align:left;vertical-align:top}th{width:22%}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.galeria.ancha{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+figure{margin:0}figure img{width:100%;border:1px solid var(--b);border-radius:10px;display:block}figcaption{font-size:.85rem;color:var(--s);text-align:center;margin-top:6px}
+pre{background:var(--f);border:1px solid var(--b);border-radius:8px;padding:14px;overflow:auto}
+footer{margin-top:48px;color:var(--s);font-size:.9rem}a{color:var(--a)}
+</style></head><body><main>
+<header><h1>m-docflow</h1>
+<p class="lead">Un solo ejecutable para compilar informes académicos y presentaciones con TeX, sin instalar nada más.</p>
+<div class="chips"><span>Rust</span><span>Tectonic (XeTeX)</span><span>Beamer</span><span>APA 7 · IEEE</span><span>macOS · Linux · Windows</span></div>
+<p class="nota">Vitrina del proyecto: el código fuente es privado y está disponible a pedido.</p></header>
+<h2>Qué resuelve</h2>
+<p>Los cursos de ingeniería piden a la vez software, informes con normas y presentaciones. El flujo habitual copia en cada curso scripts y plantillas, llena la carpeta de archivos temporales que OneDrive intenta sincronizar y sobrescribe el PDF en cada compilación. m-docflow es un motor externo: el curso guarda solo la redacción, el código y las diapositivas; la compilación ocurre en una caché aislada y cada entrega sale versionada.</p>
+<h2>Funciones</h2><table>
+<tr><th>Un ejecutable</th><td>Binario nativo en Rust con el motor TeX dentro: sin TeX Live, MiKTeX, latexmk, Node, Python ni Docker.</td></tr>
+<tr><th>Informes</th><td>Formatos institucionales y normas de citación (APA 7, IEEE), bibliografía integrada, índices de figuras y tablas.</td></tr>
+<tr><th>Presentaciones</th><td>Markdown al estilo Marp convertido a LaTeX Beamer con temas institucionales, columnas e imágenes.</td></tr>
+<tr><th>Auditoría</th><td>Revisa errores, cajas desbordadas, citas sin resolver, fuentes sustituidas y pendientes; el modo final rechaza la entrega si algo falla.</td></tr>
+<tr><th>Flujo rápido</th><td>Recompila al guardar en uno o dos segundos.</td></tr>
+<tr><th>Versionado</th><td>Cada PDF sale como TIPO-SIGLAS-AAAA-MM-DD-HHMMSS.pdf, con historial y sin archivos basura en el curso.</td></tr></table>
+<pre>m-docflow build            # informe completo
+m-docflow slides           # presentación
+m-docflow tex main.tex     # .tex propio con el motor integrado
+m-docflow watch --open     # recompila al guardar
+m-docflow doctor           # diagnóstico del entorno</pre>
+<h2>Informe producido con m-docflow</h2><p>97 páginas con formato institucional; auditoría final sin errores ni cajas desbordadas.</p><div class="galeria ancha">
+<figure><img src="img/informe-p10.jpg" alt="Índice" loading="lazy"><figcaption>Índice</figcaption></figure>
+<figure><img src="img/informe-p28.jpg" alt="Inicio de capítulo" loading="lazy"><figcaption>Inicio de capítulo</figcaption></figure>
+<figure><img src="img/informe-p44.jpg" alt="Tablas y figuras" loading="lazy"><figcaption>Tablas y figuras</figcaption></figure>
+<figure><img src="img/informe-p54.jpg" alt="Capturas y tabla de formatos" loading="lazy"><figcaption>Capturas y tabla de formatos</figcaption></figure>
+</div><h2>Presentación generada desde Markdown</h2><div class="galeria ancha">
+<figure><img src="img/diapositiva-3.jpg" alt="Capturas en columnas" loading="lazy"><figcaption>Capturas en columnas</figcaption></figure>
+<figure><img src="img/diapositiva-5.jpg" alt="Tabla y capturas" loading="lazy"><figcaption>Tabla y capturas</figcaption></figure>
+<figure><img src="img/diapositiva-6.jpg" alt="Capacidades del dispositivo" loading="lazy"><figcaption>Capacidades del dispositivo</figcaption></figure>
+<figure><img src="img/diapositiva-7.jpg" alt="Internacionalización" loading="lazy"><figcaption>Internacionalización</figcaption></figure>
+</div><footer>Marlon Torres Espinoza (<a href="https://github.com/mrln-trrs">mrln-trrs</a>) · © 2026, todos los derechos reservados.</footer>
+</main></body></html>
