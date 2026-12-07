@@ -1,4 +1,5 @@
 ---
+id: DBMUzhaE1TCMZaVOvDvG
 title: m-docflow — reports and slides with TeX in a single executable
 excerpt: A Rust tool with a built-in TeX engine that compiles academic reports and Beamer slides, audits and versions them, with no TeX Live, Node or Docker.
 status: draft

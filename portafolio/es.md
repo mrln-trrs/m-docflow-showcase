@@ -1,4 +1,5 @@
 ---
+id: DBMUzhaE1TCMZaVOvDvG
 title: m-docflow — informes y presentaciones con TeX en un solo ejecutable
 excerpt: Herramienta en Rust con el motor TeX integrado que compila informes académicos y presentaciones Beamer, los audita y los versiona, sin instalar TeX Live, Node ni Docker.
 status: draft

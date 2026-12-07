@@ -1,4 +1,5 @@
 ---
+id: khE8X1otf4mZEhU60jMT
 title: Architecture overview
 excerpt: Build pipeline: configuration, generators, built-in engine, biber in Rust, audit and versioning.
 status: draft

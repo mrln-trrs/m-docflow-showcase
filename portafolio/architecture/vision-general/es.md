@@ -1,4 +1,5 @@
 ---
+id: khE8X1otf4mZEhU60jMT
 title: Visión general de la arquitectura
 excerpt: Tubería de compilación: configuración, generadores, motor integrado, biber en Rust, auditoría y versionado.
 status: draft
