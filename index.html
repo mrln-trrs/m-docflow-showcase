@@ -15,7 +15,7 @@ table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--b)
 .galeria.ancha{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
 figure{margin:0}figure img{width:100%;border:1px solid var(--b);border-radius:10px;display:block}figcaption{font-size:.85rem;color:var(--s);text-align:center;margin-top:6px}
 pre{background:var(--f);border:1px solid var(--b);border-radius:8px;padding:14px;overflow:auto}
-footer{margin-top:48px;color:var(--s);font-size:.9rem}a{color:var(--a)}
+footer,.mte-pie{margin-top:48px;padding-top:16px;border-top:1px solid var(--b);color:var(--s);font-size:.9rem}a{color:var(--a)}
 </style></head><body><main>
 <header><h1>m-docflow</h1>
 <p class="lead">Un solo ejecutable para compilar informes académicos y presentaciones con TeX, sin instalar nada más.</p>
@@ -35,6 +35,7 @@ m-docflow slides           # presentación
 m-docflow tex main.tex     # .tex propio con el motor integrado
 m-docflow watch --open     # recompila al guardar
 m-docflow doctor           # diagnóstico del entorno</pre>
+<h2>Arquitectura</h2><p>Configuración y fuentes → generadores → <code>main.tex</code> en una caché aislada → motor integrado (Tectonic + biber en Rust) → auditoría del registro → PDF versionado. <a href="https://github.com/mrln-trrs/m-docflow-showcase/blob/main/docs/ARQUITECTURA.md">Diagramas y decisiones</a>.</p>
 <h2>Informe producido con m-docflow</h2><p>97 páginas con formato institucional; auditoría final sin errores ni cajas desbordadas.</p><div class="galeria ancha">
 <figure><img src="img/informe-p10.jpg" alt="Índice" loading="lazy"><figcaption>Índice</figcaption></figure>
 <figure><img src="img/informe-p28.jpg" alt="Inicio de capítulo" loading="lazy"><figcaption>Inicio de capítulo</figcaption></figure>
@@ -45,5 +46,5 @@ m-docflow doctor           # diagnóstico del entorno</pre>
 <figure><img src="img/diapositiva-5.jpg" alt="Tabla y capturas" loading="lazy"><figcaption>Tabla y capturas</figcaption></figure>
 <figure><img src="img/diapositiva-6.jpg" alt="Capacidades del dispositivo" loading="lazy"><figcaption>Capacidades del dispositivo</figcaption></figure>
 <figure><img src="img/diapositiva-7.jpg" alt="Internacionalización" loading="lazy"><figcaption>Internacionalización</figcaption></figure>
-</div><footer>Marlon Torres Espinoza (<a href="https://github.com/mrln-trrs">mrln-trrs</a>) · © 2026, todos los derechos reservados.</footer>
+</div><footer class="mte-pie">Marlon Torres Espinoza (<a href="https://github.com/mrln-trrs">mrln-trrs</a>)<br>Parte del <a href="https://mte-portafolio.vercel.app/es/projects">portafolio de Marlon Torres</a> · <a href="https://github.com/mrln-trrs/m-docflow-showcase">Arquitectura y decisiones en GitHub</a> · Código fuente privado · © 2026</footer>
 </main></body></html>

@@ -6,7 +6,8 @@
 
 Rust · Tectonic (XeTeX) integrado · Beamer · biber en Rust
 
-[Ver la página del proyecto](https://mrln-trrs.github.io/m-docflow-showcase/)
+[Ver la página del proyecto](https://mrln-trrs.github.io/m-docflow-showcase/) ·
+[Portafolio](https://mte-portafolio.vercel.app/es/projects)
 
 </div>
 
@@ -39,6 +40,10 @@ m-docflow tex main.tex     # .tex propio con el motor integrado
 m-docflow watch --open     # recompila al guardar
 m-docflow doctor           # diagnóstico del entorno
 ```
+
+## Arquitectura
+
+Tubería, piezas y modos: [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md). Decisiones: [docs/decisiones/](docs/decisiones/).
 
 ## Ejemplos producidos con m-docflow
 
